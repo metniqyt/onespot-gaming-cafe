@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#427794"/><stop offset=".65" stop-color="#9d88a4"/><stop offset="1" stop-color="#e0ad83"/></linearGradient></defs>
+  <path fill="url(#b)" d="M0 0h800v500H0z"/><circle cx="654" cy="96" r="47" fill="#ffe3a6" fill-opacity=".85"/>
+  <path d="M0 315 137 199l94 89 110-144 109 139 93-81 110 93 83-50 64 56v199H0z" fill="#4f6671"/>
+  <path d="m0 354 143-72 92 44 123-91 103 86 99-45 106 70 81-38 53 48v144H0z" fill="#436458"/>
+  <path d="M0 382h800v118H0z" fill="#537248"/>
+  <g fill="#946f5f"><path d="M70 375h119v125H70z"/><path d="M236 345h82v85h-82z"/><path d="M486 371h126v129H486z"/><path d="M648 351h81v87h-81z"/></g>
+  <g fill="#dba57c"><path d="m70 375 57-34 62 34z"/><path d="m236 345 42-27 40 27z"/><path d="m486 371 61-39 65 39z"/><path d="m648 351 40-29 41 29z"/></g>
+  <g fill="#b5d589"><path d="M113 420h21v21h-21zm-25 52h20v20H88zm85-39h17v17h-17zm95-70h22v22h-22zm272 36h23v22h-23zm54 73h21v21h-21zm112-101h21v22h-21z"/></g>
+  <path d="M0 488h800" stroke="#e2c17d" stroke-opacity=".6" stroke-width="4"/>
+</svg>

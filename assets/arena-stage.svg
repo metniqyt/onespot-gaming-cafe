@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#18152a"/><stop offset="1" stop-color="#090a12"/></linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67d0ff"/><stop offset=".52" stop-color="#a66cff"/><stop offset="1" stop-color="#eb72cf"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#291d4a"/><stop offset=".5" stop-color="#5e3590"/><stop offset="1" stop-color="#13314e"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#a86fff" stop-opacity=".32"/><stop offset="1" stop-color="#a86fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1600v720H0z"/>
+  <ellipse cx="785" cy="361" rx="650" ry="300" fill="url(#spot)"/>
+  <path d="M0 105 420 0h730l450 124v67L0 169z" fill="#12131f"/>
+  <path d="M0 187 800 144l800 42" stroke="url(#led)" stroke-opacity=".68" stroke-width="3"/>
+  <path d="m80 211 287-53v163L80 355zM1233 162l287 62v140l-287-58z" fill="#202032" stroke="#72608f" stroke-opacity=".55" stroke-width="3"/>
+  <path d="m113 233 218-42v119l-218 42zM1265 185l218 47v100l-218-43z" fill="#181d31"/>
+  <path d="m150 262 147-30v52l-147 30z" fill="#8450ce" fill-opacity=".75"/>
+  <path d="m1295 216 147 32v45l-147-31z" fill="#57b7d6" fill-opacity=".65"/>
+  <path d="M417 141h766v341H417z" fill="#252138" stroke="#8d6db8" stroke-width="4"/>
+  <path d="M437 160h726v302H437z" fill="url(#screen)"/>
+  <path d="m437 384 174-95 91 57 127-104 94 59 99-88 141 65v184H437z" fill="#141f38"/>
+  <path d="M437 413 618 340l112 40 127-74 115 57 130-68 61 31v136H437z" fill="#1e2b4b"/>
+  <path d="M417 482h766l53 71H364z" fill="#191925" stroke="#69577f" stroke-width="3"/>
+  <path d="M79 501h1440v18H79z" fill="url(#led)" opacity=".8"/>
+  <path d="M0 538h1600v182H0z" fill="#090b12"/>
+  <path d="M0 576 263 519l208 63 182-44 206 56 200-53 205 54 204-52 132 40v137H0z" fill="#12141e"/>
+  <g fill="#090a10">
+    <path d="m44 643 22-69 22-22 22 24 19 68v77H44z"/><path d="m138 650 17-59 24-17 22 20 18 56v70h-81z"/>
+    <path d="m258 641 23-69 22-20 25 22 20 69v77h-90z"/><path d="m366 656 19-52 24-18 25 19 17 51v62h-85z"/>
+    <path d="m1230 646 20-67 22-17 23 22 18 62v74h-83z"/><path d="m1341 654 18-59 23-19 24 21 19 57v66h-84z"/>
+    <path d="m1452 642 22-66 22-18 22 20 19 64v78h-85z"/><path d="m1087 651 18-58 23-18 24 21 17 55v73h-82z"/>
+  </g>
+  <path d="M0 707h1600" stroke="url(#led)" stroke-opacity=".55" stroke-width="7"/>
+</svg>

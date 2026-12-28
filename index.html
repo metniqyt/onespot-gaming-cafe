@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08090d">
+    <meta name="description" content="Play, connect and enjoy at ONESpot Gaming Cafe in Sagarpur, New Delhi. Explore gaming, tournaments and request a session.">
+    <title>ONESpot Gaming Cafe — Play. Connect. Enjoy.</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="ONESpot Gaming Cafe home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>ONE<span>SPOT</span></strong><small>GAMING CAFE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#games">Games</a>
+        <a href="#arena">Esports</a>
+        <a href="#offers">Offers</a>
+        <a href="#about">Our space</a>
+      </nav>
+      <a class="button button-small button-outline header-cta" href="#booking">Book a session <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content page-wrap">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT ROUND STARTS HERE</div>
+          <h1>YOUR ULTIMATE<br>GAMING <span>DESTINATION.</span></h1>
+          <p class="hero-subtitle">Good games. Better company. All in one spot.</p>
+          <div class="hero-meta">
+            <span class="status-pill"><i aria-hidden="true"></i> Check today's hours with us</span>
+            <span class="hero-location"><span aria-hidden="true">⌖</span> Sagarpur, Gandhi Market · New Delhi</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#games">Explore games <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#booking"><span class="play-icon" aria-hidden="true">▶</span> Request a session</a>
+          </div>
+          <div class="hero-foot">
+            <span>PLAY <b>•</b> CONNECT <b>•</b> ENJOY</span>
+            <a href="#experience">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-index" aria-hidden="true">01 / 04</div>
+      </section>
+
+      <section class="intro-section page-wrap" id="experience">
+        <div class="section-kicker">MORE THAN A MATCH <span>—</span> IT'S YOUR SPACE</div>
+        <div class="intro-grid">
+          <h2>Pull up a seat.<br><span>Find your people.</span></h2>
+          <p>From laid-back co-op nights to one-more-round rivalries, ONESpot is a place to play your way. Come solo, bring your squad, and make the next session yours.</p>
+        </div>
+        <div class="feature-strip">
+          <article class="feature-item">
+            <span class="feature-number">01</span><span class="feature-icon" aria-hidden="true">⌘</span>
+            <h3>Console sessions</h3><p>Pick your platform and settle in. Ask us what’s ready to play.</p>
+          </article>
+          <article class="feature-item">
+            <span class="feature-number">02</span><span class="feature-icon" aria-hidden="true">▦</span>
+            <h3>PC play</h3><p>Bring your competitive edge or discover a new favorite.</p>
+          </article>
+          <article class="feature-item">
+            <span class="feature-number">03</span><span class="feature-icon" aria-hidden="true">⌁</span>
+            <h3>Play together</h3><p>Meet up for casual matches, community events, and more.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="games-section section-block" id="games">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <div><div class="section-kicker">PICK YOUR PLAYSTYLE <span>—</span> FIND YOUR NEXT GAME</div><h2>Game <span>on.</span></h2></div>
+            <p>Game availability can change. Ask the café to confirm a title and platform before you visit.</p>
+          </div>
+          <div class="game-toolbar">
+            <div class="filter-group" role="group" aria-label="Filter games by category">
+              <button class="filter-button is-active" data-filter="all" type="button" aria-pressed="true">All games <span>09</span></button>
+              <button class="filter-button" data-filter="console" type="button" aria-pressed="false">Console</button>
+              <button class="filter-button" data-filter="pc" type="button" aria-pressed="false">PC</button>
+              <button class="filter-button" data-filter="mobile" type="button" aria-pressed="false">Mobile</button>
+            </div>
+            <span class="availability-note"><i aria-hidden="true"></i> Titles shown are suggestions</span>
+          </div>
+          <div class="game-grid" id="game-grid">
+            <article class="game-card game-card-tall" data-category="console">
+              <img src="assets/game-console.svg" alt="Illustration of a console controller" loading="lazy">
+              <div class="game-card-overlay"></div><span class="game-platform">CONSOLE · ASK ABOUT AVAILABILITY</span>
+              <div class="game-info"><div><h3>EA SPORTS FC</h3><p>Bring your best game to the pitch.</p></div><a href="#booking" class="game-link" aria-label="Request an EA Sports FC session">↗</a></div>
+            </article>
+            <article class="game-card" data-category="pc">
+              <img src="assets/game-pc.svg" alt="Illustration of a competitive gaming setup" loading="lazy">
+              <div class="game-card-overlay"></div><span class="game-platform">PC · ASK ABOUT AVAILABILITY</span>
+              <div class="game-info"><div><h3>VALORANT</h3><p>Team up and take the round.</p></div><a href="#booking" class="game-link" aria-label="Request a Valorant session">↗</a></div>
+            </article>
+            <article class="game-card" data-category="console pc">
+              <img src="assets/game-city.svg" alt="Illustration of a neon-lit open-world city" loading="lazy">
+              <div class="game-card-overlay"></div><span class="game-platform">CONSOLE / PC · ASK ABOUT AVAILABILITY</span>
+              <div class="game-info"><div><h3>GTA V</h3><p>Open-world adventures await.</p></div><a href="#booking" class="game-link" aria-label="Request a GTA V session">↗</a></div>
+            </article>
+            <article class="game-card" data-category="mobile">
+              <img src="assets/game-mobile.svg" alt="Illustration of a mobile gaming device" loading="lazy">
+              <div class="game-card-overlay"></div><span class="game-platform">MOBILE · ASK ABOUT AVAILABILITY</span>
+              <div class="game-info"><div><h3>BGMI</h3><p>Drop in, squad up, play smart.</p></div><a href="#booking" class="game-link" aria-label="Request a BGMI session">↗</a></div>
+            </article>
+            <article class="game-card" data-category="pc console">
+              <img src="assets/game-blocks.svg" alt="Illustration of a colorful block-building game world" loading="lazy">
+              <div class="game-card-overlay"></div><span class="game-platform">PC / CONSOLE · ASK ABOUT AVAILABILITY</span>
+              <div class="game-info"><div><h3>MINECRAFT</h3><p>Build a world with your crew.</p></div><a href="#booking" class="game-link" aria-label="Request a Minecraft session">↗</a></div>
+            </article>
+            <article class="game-card game-card-tall" data-category="console pc">
+              <img src="assets/game-arena.svg" alt="Illustration of a futuristic competitive game arena" loading="lazy">
+              <div class="game-card-overlay"></div><span class="game-platform">CONSOLE / PC · ASK ABOUT AVAILABILITY</span>
+              <div class="game-info"><div><h3>CALL OF DUTY</h3><p>Lock in for the next match.</p></div><a href="#booking" class="game-link" aria-label="Request a Call of Duty session">↗</a></div>
+            </article>
+          </div>
+          <p class="fine-print">Game names are trademarks of their respective owners. Titles are illustrative suggestions, not a claim of current café inventory.</p>
+        </div>
+      </section>
+
+      <section class="arena-section section-block" id="arena">
+        <div class="arena-art" aria-hidden="true"></div>
+        <div class="page-wrap arena-content">
+          <div class="section-kicker">COMMUNITY. COMPETITION. GOOD GAMES.</div>
+          <div class="arena-title"><span class="arena-overline">WELCOME TO</span><h2>ONESpot <span>ESPORTS</span><br>ARENA</h2></div>
+          <div class="arena-bottom">
+            <p>Ready to represent your squad? Tournament dates, entry details, rules, and registration will be posted here once confirmed by the organizers.</p>
+            <a class="button button-light" href="#contact">Ask about events <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="event-grid">
+            <article class="event-card"><span class="event-status">DATES TO BE ANNOUNCED</span><span class="event-game">01 / MINECRAFT</span><h3>Build. Compete.<br>Make your mark.</h3><p>Community event details coming soon.</p><a href="#contact">Get event updates <span aria-hidden="true">↗</span></a></article>
+            <article class="event-card"><span class="event-status">DATES TO BE ANNOUNCED</span><span class="event-game">02 / FREE FIRE INDIA</span><h3>Squad up.<br>Show up.</h3><p>Community event details coming soon.</p><a href="#contact">Get event updates <span aria-hidden="true">↗</span></a></article>
+            <article class="event-card"><span class="event-status">DATES TO BE ANNOUNCED</span><span class="event-game">03 / BGMI</span><h3>Play as one.<br>Climb together.</h3><p>Community event details coming soon.</p><a href="#contact">Get event updates <span aria-hidden="true">↗</span></a></article>
+          </div>
+          <div class="scrims-banner"><div><span class="section-kicker">FOR THE SQUADS WHO WANT MORE</span><h3>ONESpot <span>PAID SCRIMS</span></h3></div><p>Scrim formats, organizer-approved pricing, rules, and age requirements will be shared before any event opens. No wagering or betting.</p><a href="#contact" class="text-link">Ask about scrims <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="offers-section section-block" id="offers">
+        <div class="page-wrap">
+          <div class="offer-banner">
+            <div><div class="section-kicker">GOOD TIMES, BETTER TOGETHER</div><h2>GAMING WITHOUT<br>BREAKING THE <span>BANK.</span></h2></div>
+            <div class="offer-callout"><span class="offer-spark" aria-hidden="true">✳</span><p>STUDENT<br>DISCOUNTS</p><small>Ask us what's available</small></div>
+            <div class="offer-legal">Offers and rates are set by the café. No prices or promotions have been confirmed yet.</div>
+          </div>
+          <div class="offer-grid">
+            <article class="offer-card"><span>01 / STUDENTS</span><h3>Student specials</h3><p>Bring your student ID and ask about current deals.</p><b>Price set by café</b></article>
+            <article class="offer-card"><span>02 / GROUPS</span><h3>Squad sessions</h3><p>Planning a group hang? Ask about a package for your crew.</p><b>Price set by café</b></article>
+            <article class="offer-card"><span>03 / WEEKDAYS</span><h3>Weekday play</h3><p>Check with us for weekday sessions and availability.</p><b>Price set by café</b></article>
+            <article class="offer-card"><span>04 / FIRST VISIT</span><h3>First time here?</h3><p>Talk to the team and find the right setup for you.</p><b>Ask in person</b></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-section section-block" id="booking">
+        <div class="page-wrap booking-grid">
+          <div class="booking-copy">
+            <div class="section-kicker">YOUR NEXT SESSION IS A FEW DETAILS AWAY</div>
+            <h2>Make a plan.<br><span>We’ll take it from there.</span></h2>
+            <p>Tell us what you’d like to play and when. This creates a request on this device only—it does not reserve a slot. The café will need to confirm availability and rates directly.</p>
+            <div class="booking-note"><span aria-hidden="true">ⓘ</span><span>No live inventory or confirmed prices are connected yet. We’ll never show an unverified slot as available.</span></div>
+            <div class="local-drafts"><div><span class="section-kicker">SAVED ON THIS DEVICE</span><strong id="draft-count">0 requests</strong></div><button id="clear-drafts" type="button" class="text-button">Clear drafts</button></div>
+          </div>
+          <form class="booking-form" id="booking-form">
+            <div class="form-heading"><span class="form-step">01 <i>—</i> SESSION DETAILS</span><span class="form-required">* Required</span></div>
+            <label for="booking-name">Your name <em>*</em></label><input id="booking-name" name="name" autocomplete="name" placeholder="How should we call you?" required maxlength="70">
+            <label for="booking-contact">Email or phone <em>*</em></label><input id="booking-contact" name="contact" autocomplete="email" placeholder="A way for us to reach you" required maxlength="100">
+            <div class="form-row">
+              <div><label for="booking-category">Gaming style <em>*</em></label><select id="booking-category" name="category" required><option value="">Choose a category</option><option>Console gaming</option><option>PC gaming</option><option>Mobile gaming</option></select></div>
+              <div><label for="booking-date">Preferred date <em>*</em></label><input id="booking-date" name="date" type="date" required></div>
+            </div>
+            <div class="form-row">
+              <div><label for="booking-time">Preferred time <em>*</em></label><input id="booking-time" name="time" type="time" required></div>
+              <div><label for="booking-duration">Session length</label><select id="booking-duration" name="duration"><option>1 hour</option><option>2 hours</option><option>3 hours</option><option>Other / discuss</option></select></div>
+            </div>
+            <label for="booking-game">Game or setup (optional)</label><input id="booking-game" name="game" placeholder="Tell us what you have in mind" maxlength="100">
+            <button type="submit" class="button button-primary form-submit">Save request draft <span aria-hidden="true">↗</span></button>
+            <p class="form-disclaimer">Your request is saved in this browser only. It is not sent to the café and is not a booking confirmation.</p>
+            <div class="form-feedback" id="booking-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="about-section section-block" id="about">
+        <div class="page-wrap about-grid">
+          <div class="about-photo"><img src="assets/hero-setup.svg" alt="Illustrated gaming café setup with illuminated screens" loading="lazy"><div class="photo-label">YOUR LOCAL GAMING HANGOUT <span>NEW DELHI</span></div></div>
+          <div class="about-copy"><div class="section-kicker">ABOUT ONESPOT <span>—</span> MADE FOR PLAYERS</div><h2>A place to<br><span>play your way.</span></h2><p>ONESpot Gaming Cafe is your neighborhood place for good games and good company in Sagarpur. Whether you’re dropping in for a quick match or getting the whole squad together, there’s always room for one more round.</p><div class="about-points"><span><i>✓</i> Console, PC & mobile play</span><span><i>✓</i> A space for friends and squads</span><span><i>✓</i> Community events to come</span></div><a class="text-link" href="#contact">Come find us <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="faq-section section-block" id="faq">
+        <div class="page-wrap faq-grid"><div><div class="section-kicker">GOOD QUESTION <span>—</span> WE’VE GOT YOU</div><h2>Quick <span>answers.</span></h2></div><div class="faq-list">
+          <details><summary>What games and platforms are available? <span>+</span></summary><p>Inventory can change, and we haven’t connected a live catalogue. Game examples on this page are suggestions only—please ask the café to confirm a title and platform before you visit.</p></details>
+          <details><summary>How much does a session cost? <span>+</span></summary><p>Rates are set by the café and haven’t been provided yet. We don’t display sample prices because they could be misleading. Contact the café directly for current rates.</p></details>
+          <details><summary>Does saving a request reserve a time? <span>+</span></summary><p>No. Request drafts are stored only in your current browser. They aren’t sent to the café and don’t reserve a slot. Please confirm your visit directly with the café.</p></details>
+          <details><summary>Are tournaments or scrims open for registration? <span>+</span></summary><p>No event dates, prices, or rules have been confirmed. We’ll update this page when organizers provide details. Paid events must publish their rules and age requirements before registration.</p></details>
+          <details><summary>How do the free gaming minutes work? <span>+</span></summary><p>Sign-in and reward services aren’t connected yet, so no free minutes are being issued. We’ll publish full eligibility and reward terms before enabling a program.</p></details>
+        </div></div>
+      </section>
+
+      <section class="contact-section section-block" id="contact">
+        <div class="page-wrap contact-grid">
+          <div class="contact-copy"><div class="section-kicker">SAGARPUR, NEW DELHI <span>—</span> YOUR NEXT STOP</div><h2>Find your<br><span>ONESpot.</span></h2><p>Gandhi Market, Sagarpur<br>New Delhi, India</p><a class="button button-primary" href="https://www.google.com/maps/search/?api=1&query=Gandhi+Market%2C+Sagarpur%2C+New+Delhi%2C+India" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a><div class="contact-placeholder"><span>PHONE & SOCIALS</span><p>Contact number and social links will be added when provided by the café.</p></div></div>
+          <div class="map-frame" role="img" aria-label="Stylized map showing the Gandhi Market area in Sagarpur, New Delhi">
+            <div class="map-grid" aria-hidden="true"><span class="road road-one"></span><span class="road road-two"></span><span class="road road-three"></span><span class="road road-four"></span><span class="road road-five"></span><span class="map-park"></span><span class="map-block block-one"></span><span class="map-block block-two"></span><span class="map-block block-three"></span><span class="map-block block-four"></span></div>
+            <div class="map-pin" aria-hidden="true"><span></span></div>
+            <div class="map-caption"><span>⌖</span><div><strong>GANDHI MARKET, SAGARPUR</strong><small>New Delhi, India</small></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-wrap footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-copy"><strong>ONE<span>SPOT</span></strong><small>GAMING CAFE</small></span></a><span class="footer-tagline">PLAY <b>•</b> CONNECT <b>•</b> ENJOY</span><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+      <div class="page-wrap footer-legal"><span>© <span id="current-year"></span> ONESpot Gaming Cafe</span><span>Games and trademarks belong to their respective owners.</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </footer>
+
+    <button class="assistant-launcher" id="assistant-launcher" type="button" aria-label="Open ONESPOT assistant" aria-expanded="false" aria-controls="assistant-panel"><span class="bot-icon" aria-hidden="true">✳</span><span>Ask ONESPOT</span><span class="launcher-dot"></span></button>
+    <aside class="assistant-panel" id="assistant-panel" aria-label="ONESpot FAQ assistant" aria-hidden="true">
+      <div class="assistant-head"><div class="assistant-avatar" aria-hidden="true">✳</div><div><strong>ONESpot AI</strong><small><i></i> FAQ assistant · on this device</small></div><button id="assistant-close" type="button" aria-label="Close assistant">×</button></div>
+      <div class="assistant-messages" id="assistant-messages" aria-live="polite"><div class="chat-message assistant-message">Hey Gamer! Welcome to ONESpot Gaming Cafe. 🎮 What are you planning to play today?<small>I can help with the info on this page. I don’t have live rates or availability.</small></div></div>
+      <div class="quick-prompts"><button type="button" data-question="What games are available?">Games</button><button type="button" data-question="What are your rates?">Rates</button><button type="button" data-question="How do I book?">Booking</button></div>
+      <form class="assistant-form" id="assistant-form"><label class="visually-hidden" for="assistant-input">Ask ONESpot a question</label><input id="assistant-input" placeholder="Ask a question..." maxlength="300" autocomplete="off" required><button type="submit" aria-label="Send message">↑</button></form>
+      <p class="assistant-disclaimer">FAQ helper only. No AI service is connected.</p>
+    </aside>
+  </body>
+</html>
